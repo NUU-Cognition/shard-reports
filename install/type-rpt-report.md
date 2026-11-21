@@ -15,7 +15,6 @@ A research finding, code review, concept explainer, or technical analysis. Repor
 |----------|-------|
 | Tag | `#rpt/report` |
 | Location | `Mesh/Types/Reports/` |
-| Archive | `Mesh/Archive/Reports/` |
 | Naming | `(Report) NNN [Name].md` |
 | Numbering | `flint helper type newnumber Report` |
 

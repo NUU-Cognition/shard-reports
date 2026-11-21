@@ -1,3 +1,7 @@
+# 0.2.3
+
+- No archive folder (NUU Flint Task 1362). `folders:` has no `Mesh/Archive/` entry. The type file has no `Archive` row. An archived artifact stays in its folder with the status `archived`. The flat section `Mesh/Sections/(Section) Archive/` holds the old archive files, and no skill moves a new file there.
+
 # 0.2.1
 
 - One workflow for each mode (NUU Orbh Task 748). The headless workflow `hwkfl-rpt-create` and the headless init `hinit-rpt` are merged into `wkfl-rpt-create` and `init-rpt`. The review stage has a `> [!headless]` callout: a headless session does a self-check with no person gate. One invocation file serves both modes, and the mode comes from the Orbh session. A headless task calls `flint shard invoke rpt create` with no `--headless`.
