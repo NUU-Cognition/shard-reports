@@ -1,6 +1,7 @@
 # 0.2.3
 
 - No archive folder (NUU Flint Task 1362). `folders:` has no `Mesh/Archive/` entry. The type file has no `Archive` row. An archived artifact stays in its folder with the status `archived`. The flat section `Mesh/Sections/(Section) Archive/` holds the old archive files, and no skill moves a new file there.
+- The shard installs no dashboard (NUU Flint Task 1375). `install:` has no entry for `Mesh/(Dashboard) Reports.md`, and the payload `install/inst-rpt-dashboard.md` is deleted. An install of this version deletes an installed `(Dashboard) Reports.md` that has no change. A changed copy stays, and the lock record stops listing it. No init, skill, workflow, template, or knowledge file names the dashboard now.
 
 # 0.2.1
 

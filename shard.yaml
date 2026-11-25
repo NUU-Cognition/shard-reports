@@ -14,10 +14,5 @@ types:
   - name: Report
     source: type-rpt-report.md
 
-install:
-  - source: inst-rpt-dashboard.md
-    dest: Mesh/(Dashboard) Reports.md
-    mode: once
-
 folders:
   - Mesh/Types/Reports/

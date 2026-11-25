@@ -13,12 +13,6 @@ active → consumed
 | `active` | Report is current and relevant |
 | `consumed` | Report has been read/used, kept for reference |
 
-## Dashboards
-
-| Dashboard | Purpose | Maintained By |
-|-----------|---------|---------------|
-| `(Dashboard) Reports.md` | Shows all reports by status | DataviewJS |
-
 ## Templates
 
 | Template | File | Purpose |
@@ -40,7 +34,7 @@ active → consumed
 
 # Headless
 
-A headless or subagent Orbh session has no person at the terminal. It loads this init with `flint shard start rpt`, as an interactive session does. The report lifecycle (`active → consumed`), the dashboard, and the template do not change. Follow the `> [!headless]` callouts of the workflow: the review is a self-check, and no step waits for a person.
+A headless or subagent Orbh session has no person at the terminal. It loads this init with `flint shard start rpt`, as an interactive session does. The report lifecycle (`active → consumed`) and the template do not change. Follow the `> [!headless]` callouts of the workflow: the review is a self-check, and no step waits for a person.
 
 ## Orbh Interface
 

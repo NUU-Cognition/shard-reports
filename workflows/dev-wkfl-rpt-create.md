@@ -64,7 +64,6 @@ You can run this workflow as a shard invocation. The invocation is a durable rec
 # Output
 
 - New report in `Mesh/Types/Reports/`
-- Report visible in `(Dashboard) Reports.md`
 
 > [!headless]
 > - The report is in `active` status
